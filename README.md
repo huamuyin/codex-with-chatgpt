@@ -1,5 +1,7 @@
 # Codex with ChatGPT
 
+> [Project continuity policy (2026-12-06)](docs/GLOBAL_NO_C2C_PROJECT_CONTINUITY_20261206.md). This permanent policy supersedes earlier C2C health gates, failure-based blocking, and recovery requirements.
+
 > ChatGPT owns planning, review, and governance. Codex provides the coding engine.
 
 > [!IMPORTANT]
