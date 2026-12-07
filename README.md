@@ -2,6 +2,10 @@
 
 > [Project continuity policy (2026-12-06)](docs/GLOBAL_NO_C2C_PROJECT_CONTINUITY_20261206.md). This permanent policy supersedes earlier C2C health gates, failure-based blocking, and recovery requirements.
 
+## GitHub progress records
+
+Main Chat, specialist chats and Codex follow the [progress policy](docs/GITHUB_PROGRESS_SYNC.md). Read the [current state](docs/CURRENT_STATE.md) and [append-only log](docs/PROGRESS_LOG.md) at the live authorized branch head before starting work. Record every substantive step and confirm the GitHub update before a pause, handoff or context end.
+
 > ChatGPT owns planning, review, and governance. Codex provides the coding engine.
 
 > [!IMPORTANT]

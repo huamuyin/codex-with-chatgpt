@@ -1,0 +1,9 @@
+# Continuous GitHub progress synchronization
+
+This policy applies to Main Chat, specialist chats and Codex working on this fork. Start by checking the authorized GitHub branch and its live HEAD. Read the task contract, [current state](CURRENT_STATE.md) and [append-only progress log](PROGRESS_LOG.md).
+
+- Update the current state and append an event after each substantive step. Capture task starts, scope and decisions, implementation, tests, regressions, failures, blockers, delivery and acceptance. Sync before pausing, handing off, waiting for a decision or reaching the end of a context.
+- Each event records time and time zone, task and event ID, role, state, completed and pending work, relevant paths and commit or build identity, scope of checks and actual results, input and output SHA256, safe evidence locations, duration, usage and cost when relevant, plus the next step. Mark unknown items `UNKNOWN` and inapplicable items `NOT_APPLICABLE`.
+- Main Chat owns governance, decisions and independent acceptance within its authorized governance texts. Codex owns local implementation, testing and Git. Specialist chats record their authorized results. Code and release writes follow the task's existing approvals.
+- Before committing, verify repository, branch, HEAD, dirty work, upstream and divergence. Preserve unpublished work, review the exact diff, update the authorized branch by fast-forward and read back HEAD and changed texts. If synchronization fails, preserve the work, record `GITHUB_SYNC_PENDING`, the last verified HEAD, error and recovery step.
+- Public governance records use public-safe project information only. Keep private project references and runtime material in their authorized locations. Log both successful and failed steps and retain historical entries. Keep task and acceptance decisions with their evidence. Initialize the same state and log when adopting a new project.
